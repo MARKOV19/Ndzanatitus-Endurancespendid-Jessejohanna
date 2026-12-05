@@ -7,7 +7,7 @@ here we demonstrates the collaboration betwwen three developers using GIT AND GI
 ## CONTRIBUTORS
 - partner A: NDZANA TITUS GISLAIN PATRICK (@MARKOV19)
 
-- partner B: Name (@USERNAME)
+- partner B: NJIWOH ENDURANCE SPLENDID (@endurancesplendid)
 
 - partner C: Name (@USERNAME)
 
