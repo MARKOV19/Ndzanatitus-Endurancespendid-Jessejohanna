@@ -9,5 +9,5 @@ here we demonstrates the collaboration betwwen three developers using GIT AND GI
 
 - partner B: NJIWOH ENDURANCE SPLENDID (@endurancesplendid)
 
-- partner C: Name (@USERNAME)
+- partner C:MANDE JOHANNA PRINCESS JESSE Name (@beautyjohanna)
 
